@@ -17,6 +17,50 @@ public class Player {
         this.wickets = wickets;
     }
 
-    // Getters and Setters
-    // toString() method
+    // ✅ Add Getters
+    public int getId() {
+        return id;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public String getTeam() {
+        return team;
+    }
+
+    public String getRole() {
+        return role;
+    }
+
+    public int getRuns() {
+        return runs;
+    }
+
+    public int getWickets() {
+        return wickets;
+    }
+
+    // ✅ Add Setters (if needed for updates)
+    public void setRuns(int runs) {
+        this.runs = runs;
+    }
+
+    public void setWickets(int wickets) {
+        this.wickets = wickets;
+    }
+
+    // ✅ Optional: To print nicely
+    @Override
+    public String toString() {
+        return "Player{" +
+                "id=" + id +
+                ", name='" + name + '\'' +
+                ", team='" + team + '\'' +
+                ", role='" + role + '\'' +
+                ", runs=" + runs +
+                ", wickets=" + wickets +
+                '}';
+    }
 }
